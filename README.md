@@ -88,10 +88,6 @@ Explainable AI · Multimodal learning · Computer vision · Document question-an
 - **IIT Madras** — BS in Data Science
 - **Vijaybhoomi University** — B.Tech in Computer Science and Engineering, AI/ML specialisation
 
-### Leadership
-
-- Founder and Secretary, **Karwan-E-Adab** Literary Club — event leadership and cultural coordination
-
 ---
 
 <div align="center">
