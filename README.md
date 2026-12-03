@@ -56,20 +56,20 @@ Rule-based behavioral anomaly detection that generates early distress alerts fro
 
 ## GitHub Stats & Trophies
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=nishi-kasat&theme=nightowl&hide_border=true&cache_seconds=86400" alt="nishi-kasat's GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=nishi-kasat&hide_border=true&background=0D1117&stroke=161B22&ring=E3D2AE&fire=C9A876&currStreakLabel=E6EDF3&currStreakNum=E6EDF3&sideNums=E6EDF3&sideLabels=8B949E&dates=8B949E" alt="nishi-kasat's GitHub Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nishi-kasat&show_icons=true&theme=nightowl&hide_border=true" alt="nishi-kasat's GitHub Stats" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nishi-kasat&layout=compact&theme=nightowl&hide_border=true" alt="Top Languages" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=nishi-kasat&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E3D2AE&icon_color=C9A876&text_color=E6EDF3&border_color=161B22" alt="nishi-kasat's GitHub Stats" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nishi-kasat&layout=compact&hide_border=true&bg_color=0D1117&title_color=E3D2AE&text_color=E6EDF3&border_color=161B22" alt="Top Languages" width="49%" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=nishi-kasat&theme=nightowl&no-frame=true&margin-w=8&row=2&column=4" alt="Nishi Kasat's GitHub Trophies" />
+  <img src="https://github-profile-trophy.vercel.app/?username=nishi-kasat&theme=gruvbox&no-frame=true&margin-w=8&row=2&column=4" alt="Nishi Kasat's GitHub Trophies" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nishi-kasat&theme=react-dark&hide_border=true" alt="nishi-kasat's Activity Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nishi-kasat&hide_border=true&bg_color=0D1117&color=E3D2AE&line=C9A876&point=E6EDF3&area=true&area_color=161B22&title_color=E3D2AE&text_color=8B949E" alt="nishi-kasat's Activity Graph" />
 </p>
 
 ## Languages & Tools
@@ -102,7 +102,7 @@ Vercel (deployment)
 ## Connect with Me
 <p align="center">
 <a href="https://www.linkedin.com/in/ernishikasat/" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" height="40" style="margin: 0 8px;"/></a>
-<a href="https://nishi-kasat.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-nishi--kasat.vercel.app-C4A7FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" height="28" style="margin: 0 8px;"/></a>
+<a href="https://nishi-kasat.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-nishi--kasat.vercel.app-E3D2AE?style=for-the-badge&logo=vercel&logoColor=1a1a1a" alt="Portfolio" height="28" style="margin: 0 8px;"/></a>
 </p>
 
 <div align="center">

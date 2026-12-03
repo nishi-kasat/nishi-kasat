@@ -20,8 +20,8 @@ jobs:
         with:
           github_user_name: nishi-kasat
           outputs: |
-            dist/snake-dark.svg?palette=github-dark&color_snake=%23C4A7FF&color_dots=%23161B22,%232a2340,%233a2d4d,%23C4A7FF,%23E8A0BF
-            dist/snake.svg?palette=github-light&color_snake=%23E8A0BF&color_dots=%23ebedf0,%23f3d9e4,%23f0b8cf,%23E8A0BF,%23C4A7FF
+            dist/snake-dark.svg?palette=github-dark&color_snake=%23E3D2AE&color_dots=%23161B22,%232d2821,%234a4030,%23C9A876,%23E3D2AE
+            dist/snake.svg?palette=github-light&color_snake=%23C9A876&color_dots=%23f0ead9,%23e6d9ba,%23d9c495,%23C9A876,%23E3D2AE
 
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v4

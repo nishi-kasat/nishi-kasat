@@ -3,17 +3,17 @@
     <style>
       .bg { fill: #0D1117; }
       .bar { fill: #161B22; }
-      .dot-r { fill: #E8A0BF; }
-      .dot-y { fill: #C4A7FF; opacity: 0.7; }
+      .dot-r { fill: #C9A876; }
+      .dot-y { fill: #E3D2AE; opacity: 0.7; }
       .dot-g { fill: #8B949E; opacity: 0.5; }
       .title { fill: #8B949E; font-size: 13px; }
-      .prompt { fill: #C4A7FF; font-size: 14px; }
+      .prompt { fill: #E3D2AE; font-size: 14px; }
       .cmd { fill: #E6EDF3; font-size: 14px; }
-      .key { fill: #E8A0BF; font-size: 14px; }
+      .key { fill: #C9A876; font-size: 14px; }
       .val { fill: #E6EDF3; font-size: 14px; }
       .muted { fill: #8B949E; font-size: 14px; }
-      .accentline { fill: none; stroke: #C4A7FF; stroke-width: 1; opacity: 0.35; }
-      .cursor { fill: #E8A0BF; }
+      .accentline { fill: none; stroke: #E3D2AE; stroke-width: 1; opacity: 0.35; }
+      .cursor { fill: #C9A876; }
     </style>
   </defs>
 
