@@ -1,5 +1,3 @@
-<img src="./assets/terminal-banner.svg" alt="Nishi Kasat — banner" width="100%" />
-
 ## About Me
 - Dual-degree student working across AI/ML engineering and applied research — B.Tech in Computer Science and Engineering (AI/ML specialisation) at Vijaybhoomi University, alongside a BS in Data Science at IIT Madras.
 - Most recently built a multimodal driver-distraction detection system (vision transformer + geometric features + fused classifier), evaluated on a driver-disjoint split rather than a random one, to test whether it actually generalises to people the model has never seen.
