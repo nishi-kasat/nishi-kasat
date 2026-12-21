@@ -9,6 +9,9 @@
 MobileViT visual embeddings + MediaPipe geometric features, fused through a ResidualMLP classifier, with SHAP-based explainability. MobileViT-XXS baseline: **84% accuracy**. Fused model: **95.22% validation accuracy, macro F1 0.9534**, evaluated on a driver-disjoint split. SHAP (DeepExplainer) used for global, local, and per-modality attribution.
 *Note: training and evaluation are real and verified from saved notebook outputs. The Milestone 7 real-time demo script is a packaging stub - documented plainly in the repo's README rather than hidden.*
 
+**[Agentic Petition Triage Workflow](https://github.com/nishi-kasat/petition-triage)**
+Dual-framework implementation (**LangGraph** `StateGraph` + **CrewAI** `Flow`/`Crew`) running locally on Ollama (`qwen2.5:7b`) for academic petition triage. Features adaptive routing, hybrid deterministic Python guardrails + LLM substance critic bounded to 2 automated revisions, and suspend/resume Human-in-the-Loop `interrupt()` checkpoints—with **12/12** pytest unit/integration tests and **12/12** deterministic benchmark cases passing in CI.
+
 **[Document QA Research Assistant](https://github.com/nishi-kasat/document-qa-research-assistant)**
 RAG over PDFs/text: chunking via LangChain, swappable embedding backends (sentence-transformers, TF-IDF fallback, Gemini, OpenAI), FAISS/Chroma retrieval, and a relevance-threshold check for out-of-document questions. Runs fully offline via a deterministic extractive fallback when no API key is set.
 
@@ -36,6 +39,7 @@ Rule-based behavioral anomaly detection that generates early distress alerts fro
 - [traffic-sign-recognition](https://github.com/nishi-kasat/traffic-sign-recognition) - SVM vs. CNN on GTSRB
 
 **AI, NLP & Machine Learning**
+- [petition-triage](https://github.com/nishi-kasat/petition-triage) - dual LangGraph & CrewAI agentic triage pipeline with hybrid guardrails & HITL
 - [document-qa-research-assistant](https://github.com/nishi-kasat/document-qa-research-assistant) - multi-backend RAG pipeline
 - [idea-evaluator](https://github.com/nishi-kasat/idea-evaluator) - embedding + regression-based idea scoring
 - [automated-ml-pipeline](https://github.com/nishi-kasat/automated-ml-pipeline) - automated model training platform
@@ -74,7 +78,7 @@ Rule-based behavioral anomaly detection that generates early distress alerts fro
 
 > ## AI / ML
 <p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" alt="TensorFlow" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/keras/keras-original.svg" alt="Keras" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" alt="OpenCV" width="48" height="48" style="margin: 4px;" /></p>
-scikit-learn · MediaPipe · LangChain · sentence-transformers
+scikit-learn · MediaPipe · LangChain · LangGraph · CrewAI · Ollama · sentence-transformers
 
 > ## Frontend
 <p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
