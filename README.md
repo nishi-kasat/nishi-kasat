@@ -1,23 +1,23 @@
 ## About Me
-- Dual-degree student working across AI/ML engineering and applied research — B.Tech in Computer Science and Engineering (AI/ML specialisation) at Vijaybhoomi University, alongside a BS in Data Science at IIT Madras.
+- Dual-degree student working across AI/ML engineering and applied research - B.Tech in Computer Science and Engineering (AI/ML specialisation) at Vijaybhoomi University, alongside a BS in Data Science at IIT Madras.
 - Most recently built a multimodal driver-distraction detection system (vision transformer + geometric features + fused classifier), evaluated on a driver-disjoint split rather than a random one, to test whether it actually generalises to people the model has never seen.
-- I build things end-to-end: data pipeline, model, evaluation, and — where it belongs — a usable interface, not just notebooks.
+- I build things end-to-end: data pipeline, model, evaluation, and - where it belongs - a usable interface, not just notebooks.
 - Founder and Secretary, **Karwan-E-Adab** Literary Club.
 
 ## Featured Projects
 
 **[Explainable Multimodal Driver Distraction Detection](https://github.com/nishi-kasat/driver-distraction-detection)**
 MobileViT visual embeddings + MediaPipe geometric features, fused through a ResidualMLP classifier, with SHAP-based explainability. MobileViT-XXS baseline: **84% accuracy**. Fused model: **95.22% validation accuracy, macro F1 0.9534**, evaluated on a driver-disjoint split. SHAP (DeepExplainer) used for global, local, and per-modality attribution.
-*Note: training and evaluation are real and verified from saved notebook outputs. The Milestone 7 real-time demo script is a packaging stub — documented plainly in the repo's README rather than hidden.*
+*Note: training and evaluation are real and verified from saved notebook outputs. The Milestone 7 real-time demo script is a packaging stub - documented plainly in the repo's README rather than hidden.*
 
 **[Document QA Research Assistant](https://github.com/nishi-kasat/document-qa-research-assistant)**
 RAG over PDFs/text: chunking via LangChain, swappable embedding backends (sentence-transformers, TF-IDF fallback, Gemini, OpenAI), FAISS/Chroma retrieval, and a relevance-threshold check for out-of-document questions. Runs fully offline via a deterministic extractive fallback when no API key is set.
 
 **[HandGuardCV](https://github.com/nishi-kasat/handguard-cv)**
-Real-time hand-proximity safety monitor built entirely with classical CV — HSV/YCrCb skin-color thresholding, contour-based fingertip estimation, geometric distance-to-boundary logic. No deep learning, no MediaPipe — just OpenCV and NumPy.
+Real-time hand-proximity safety monitor built entirely with classical CV - HSV/YCrCb skin-color thresholding, contour-based fingertip estimation, geometric distance-to-boundary logic. No deep learning, no MediaPipe - just OpenCV and NumPy.
 
 **[Automated ML Pipeline (Streamlit)](https://github.com/nishi-kasat/automated-ml-pipeline)**
-Upload any CSV and get automatic preprocessing, a fixed model zoo trained per problem type, cross-validation capped to the smallest class size, and a downloadable best model — chosen by F1/R² with confusion-matrix and actual-vs-predicted visualizations.
+Upload any CSV and get automatic preprocessing, a fixed model zoo trained per problem type, cross-validation capped to the smallest class size, and a downloadable best model - chosen by F1/R² with confusion-matrix and actual-vs-predicted visualizations.
 
 **[Traffic Sign Recognition Benchmark](https://github.com/nishi-kasat/traffic-sign-recognition)**
 Head-to-head on GTSRB: SVM on raw pixels (**78.44%**), SVM on HOG features (**80.54%**), CNN (**87.75%**). Includes an honest limitations note on a center-cropped evaluation variant that *hurt* CNN accuracy.
@@ -31,24 +31,24 @@ Rule-based behavioral anomaly detection that generates early distress alerts fro
 ## Project Directory
 
 **Computer Vision & Deep Learning**
-- [driver-distraction-detection](https://github.com/nishi-kasat/driver-distraction-detection) — multimodal explainable driver-distraction detection
-- [handguard-cv](https://github.com/nishi-kasat/handguard-cv) — classical-CV hand-proximity safety monitor
-- [pneumonia-detection](https://github.com/nishi-kasat/pneumonia-detection) — CNN pneumonia classification from chest X-rays
-- [traffic-sign-recognition](https://github.com/nishi-kasat/traffic-sign-recognition) — SVM vs. CNN on GTSRB
+- [driver-distraction-detection](https://github.com/nishi-kasat/driver-distraction-detection) - multimodal explainable driver-distraction detection
+- [handguard-cv](https://github.com/nishi-kasat/handguard-cv) - classical-CV hand-proximity safety monitor
+- [pneumonia-detection](https://github.com/nishi-kasat/pneumonia-detection) - CNN pneumonia classification from chest X-rays
+- [traffic-sign-recognition](https://github.com/nishi-kasat/traffic-sign-recognition) - SVM vs. CNN on GTSRB
 
 **AI, NLP & Machine Learning**
-- [document-qa-research-assistant](https://github.com/nishi-kasat/document-qa-research-assistant) — multi-backend RAG pipeline
-- [idea-evaluator](https://github.com/nishi-kasat/idea-evaluator) — embedding + regression-based idea scoring
-- [automated-ml-pipeline](https://github.com/nishi-kasat/automated-ml-pipeline) — automated model training platform
-- [student-distress-detection](https://github.com/nishi-kasat/student-distress-detection) — rule-based behavioral anomaly detection for early distress alerts
+- [document-qa-research-assistant](https://github.com/nishi-kasat/document-qa-research-assistant) - multi-backend RAG pipeline
+- [idea-evaluator](https://github.com/nishi-kasat/idea-evaluator) - embedding + regression-based idea scoring
+- [automated-ml-pipeline](https://github.com/nishi-kasat/automated-ml-pipeline) - automated model training platform
+- [student-distress-detection](https://github.com/nishi-kasat/student-distress-detection) - rule-based behavioral anomaly detection for early distress alerts
 
 **Full-Stack Development**
-- [placement-portal](https://github.com/nishi-kasat/placement-portal) — multi-role placement management system
-- [vehicle-parking-app](https://github.com/nishi-kasat/vehicle-parking-app) — Flask vehicle parking management app
+- [placement-portal](https://github.com/nishi-kasat/placement-portal) - multi-role placement management system
+- [vehicle-parking-app](https://github.com/nishi-kasat/vehicle-parking-app) - Flask vehicle parking management app
 
 **Web Development**
-- [my-portfolio](https://github.com/nishi-kasat/my-portfolio) — personal portfolio (React + Vite + Tailwind)
-- [finlit-workshop-website](https://github.com/nishi-kasat/finlit-workshop-website) — financial-literacy workshop landing page
+- [my-portfolio](https://github.com/nishi-kasat/my-portfolio) - personal portfolio (React + Vite + Tailwind)
+- [finlit-workshop-website](https://github.com/nishi-kasat/finlit-workshop-website) - financial-literacy workshop landing page
 
 ## GitHub Stats & Trophies
 <p align="center">
@@ -92,8 +92,8 @@ FastAPI
 Vercel (deployment)
 
 ## Education
-- **IIT Madras** — BS in Data Science
-- **Vijaybhoomi University** — B.Tech in Computer Science and Engineering, AI/ML specialisation
+- **IIT Madras** - BS in Data Science
+- **Vijaybhoomi University** - B.Tech in Computer Science and Engineering, AI/ML specialisation
 
 ## Connect with Me
 <p align="center">
